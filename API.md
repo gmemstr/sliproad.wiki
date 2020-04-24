@@ -54,7 +54,7 @@ curl http://localhost:3000/api/files/disk
 _POST_ data will attempt to be parsed as a multipart form, looking for a `file:` field containg the file in question.
 
 ```
-curl -X POST -F secret=@file.txt http://localhost:3000/api/files/disk
+curl -X POST -F file=@file.txt http://localhost:3000/api/files/disk
 ```
 
 **GET POST** `/api/files/{provider}/{directory/filename}`
@@ -68,7 +68,7 @@ curl http://localhost:3000/api/files/disk/Documents
 _POST_ data will attempt to be parsed as a multipart form, looking for a `file:` field containg the file in question.
 
 ```
-curl -X POST -F secret=@file.txt http://localhost:3000/api/files/disk/Documents
+curl -X POST -F file=@file.txt http://localhost:3000/api/files/disk/Documents
 ```
 
 ## Authentication API
